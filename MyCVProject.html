@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christian Alexander Stråhle - CV</title>
+    
+    <!-- This is CSS: It handles all the colors, spacing, layout, and fonts -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #2c3e50; /* A dark, modern slate gray background */
+            color: #333333;
+        }
+
+        /* The Main CV Container */
+        .cv-container {
+            max-width: 850px;
+            margin: 40px auto;
+            background-color: #ffffff;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            overflow: hidden;
+            border-radius: 4px;
+        }
+
+        /* Top Header Banner matching the template style */
+        .header {
+            background-color: #d35400; /* Distinct professional accent color */
+            color: #ffffff;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 34px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .header p {
+            margin: 8px 0 0 0;
+            font-size: 18px;
+            color: #f39c12;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        /* Layout Grid: Splitting page into Left and Right Columns */
+        .main-content {
+            display: flex;
+        }
+
+        /* Left Side Column (Contact & Core Competencies) */
+        .left-column {
+            flex: 1;
+            background-color: #f8f9fa;
+            padding: 30px;
+            border-right: 1px solid #e2e8f0;
+        }
+
+         .profile-pic {
+            display: block;
+            width: 150px;       /* Sets the width of the image */
+            height: 150px;      /* Sets the height of the image */
+            object-fit: cover;  /* Prevents the image from stretching weirdly */
+            border-radius: 50%; /* This cuts the square image into a perfect circle! */
+            margin: 0 auto 25px auto; /* Centers the image and adds space below it */
+            border: 3px solid #d35400; /* Adds a nice colored ring around your photo */
+        }
+
+        /* Right Side Column (Profile, Experience, Education) */
+        .right-column {
+            flex: 1.8;
+            padding: 30px;
+        }
+
+        /* Section Headings Styling */
+        h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #d35400;
+            padding-bottom: 5px;
+            font-size: 16px;
+            text-transform: uppercase;
+            margin-top: 0;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+
+        /* Contact Details Styling */
+        .contact-info p {
+            margin: 12px 0;
+            font-size: 14px;
+            line-height: 1.4;
+        }
+
+        .contact-info strong {
+            color: #2c3e50;
+        }
+
+        /* Competency list bullet structure */
+        .skills-list {
+            padding-left: 18px;
+            margin: 0;
+        }
+
+        .skills-list li {
+            font-size: 13px;
+            margin-bottom: 8px;
+            line-height: 1.4;
+        }
+
+        /* Individual blocks for Work and Education timeline items */
+        .item-block {
+            margin-bottom: 25px;
+        }
+
+        .item-title {
+            font-weight: bold;
+            font-size: 15px;
+            color: #2c3e50;
+            margin: 0;
+        }
+
+        .item-subtitle {
+            color: #e67e22;
+            font-weight: bold;
+            font-size: 13px;
+            margin: 3px 0 8px 0;
+        }
+
+        .item-desc {
+            font-size: 13.5px;
+            line-height: 1.5;
+            margin: 0;
+            color: #555555;
+        }
+
+        .item-bullets {
+            padding-left: 18px;
+            margin: 5px 0 0 0;
+        }
+
+        .item-bullets li {
+            font-size: 13.5px;
+            line-height: 1.5;
+            color: #555555;
+            margin-bottom: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Main Outer Container -->
+    <div class="cv-container">
+        
+        <!-- Header Section matching Michelle Robinson formatting from CV.pdf -->
+        <header class="header">
+            <h1>Christian Alexander Stråhle</h1>
+            <p>Programmer & Tech Professional</p>
+        </header>
+
+        <!-- Main Body Grid Split -->
+        <main class="main-content">
+            
+            <!-- LEFT COLUMN: Contact, Skills, & Languages -->
+            <aside class="left-column">
+                 
+                <img src="myprofilepic.jpeg" alt="Christian picture" class="profile-pic">
+
+                <!-- Contact Information -->
+                <section class="contact-info">
+                    <h2>Contact Info</h2>
+                    <p>📍 Malmö, Sweden (100% Remote Open)</p>
+                    <p>✉️ thebonemeal23@gmail.com</p>
+
+                    
+                        <a href="https://www.linkedin.com/in/christian-stråhle-0520ba231/ "> 🔗 My LinkedIn Profile</a>
+                    </p>
+                </section>
+
+                <br>
+
+                <!-- Core Competencies -->
+                <section class="contact-info">
+                    <h2>Core Skills</h2>
+                    <ul class="skills-list">
+                        <li><strong>Admin & Tech:</strong> Microsoft 365 (Advanced Excel, Word), Digital Documentation, Data Management.</li>
+                        <li><strong>Technical & Design:</strong> Python, JavaScript, C#, CAD/CAM, Drawing Interpretation.</li>
+                        <li><strong>Soft Skills:</strong> High Autonomy, Quality Assurance, Distributed Collaboration, Process Optimization.</li>
+                    </ul>
+                </section>
+
+                <br>
+
+                <!-- Languages -->
+                <section class="contact-info">
+                    <h2>Languages</h2>
+                    <p>🇸🇪 <strong>Swedish:</strong> Native</p>
+                    <p>🇬🇧 <strong>English:</strong> Fluent</p>
+                    <p>🇪🇸 <strong>Spanish:</strong> Fluent</p>
+                </section>
+
+            </aside>
+
+            <!-- RIGHT COLUMN: Profile, Work Experience, Education, Certifications -->
+            <section class="right-column">
+                
+                <!-- Professional Profile -->
+                <div class="item-block">
+                    <h2>Professional Profile</h2>
+                    <p class="item-desc">
+                        Structured, detail-oriented, and tech-savvy professional with a background in Computer & Communication Technology, administration, and digital documentation. Proven track record of working independently and in distributed teams under strict quality standards. Highly proficient in Microsoft 365 and quick to master new digital workflows and AI integrations.
+                    </p>
+                </div>
+
+                <!-- Work Experience Section -->
+                <div class="item-block">
+                    <h2>Work Experience</h2>
+                    
+                    <div class="item-block">
+                        <p class="item-title">Technical Translator & Documentation Specialist</p>
+                        <p class="item-subtitle">Wootie | 2021 - 2023 (Remote / Hybrid)</p>
+                        <ul class="item-bullets">
+                            <li>Translated, structured, and audited technical content and documentation for digital platforms.</li>
+                            <li>Utilized Microsoft 365 to manage, track, and update large datasets and administrative logs.</li>
+                            <li>Ensured 100% accuracy, clarity, and compliance across content management systems.</li>
+                        </ul>
+                    </div>
+
+                    <div class="item-block">
+                        <p class="item-title">Assembly Technician (Quality Focus)</p>
+                        <p class="item-subtitle">Aimpoint | Aug 2025 - Feb 2026</p>
+                        <ul class="item-bullets">
+                            <li>Executed complex assembly tasks strictly following standardized digital work instructions.</li>
+                            <li>Performed meticulous quality control checks and logged technical documentation.</li>
+                            <li>Collaborated effectively within a high-performance team to meet daily targets.</li>
+                        </ul>
+                    </div>
+
+                    <div class="item-block">
+                        <p class="item-title">CAD Assistant (Internship)</p>
+                        <p class="item-subtitle">Scanfil | 2024</p>
+                        <ul class="item-bullets">
+                            <li>Assisted engineers with technical drawings, CAD layouts, and underlying technical data.</li>
+                            <li>Documented system changes, maintaining strict version control and traceability.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Education Section -->
+                <div class="item-block">
+                    <h2>Education & Training</h2>
+                    
+                    <div class="item-block">
+                        <p class="item-title">Programmer (AI Specialization)</p>
+                        <p class="item-subtitle">Lexicon</p>
+                        <p class="item-desc">Focused on Python, JavaScript, C#, and the practical implementation and mechanics of AI systems.</p>
+                    </div>
+
+                    <div class="item-block">
+                        <p class="item-title">CNC & CAD/CAM Professional Training</p>
+                        <p class="item-subtitle">Veldi Kompetens</p>
+                        <p class="item-desc">Technical drawing analysis, system configurations, and structured workflows.</p>
+                    </div>
+
+                    <div class="item-block">
+                        <p class="item-title">Computer & Communication Technology Diploma</p>
+                        <p class="item-subtitle">Cybergymnasiet</p>
+                        <p class="item-desc">Foundational IT infrastructure, networking, and technical troubleshooting.</p>
+                    </div>
+                </div>
+
+                <!-- Certifications Section -->
+                <div class="item-block">
+                    <h2>Certifications</h2>
+                    <ul class="item-bullets">
+                        <li>Lean Six Sigma Yellow Belt (Process Optimization)</li>
+                        <li>Google AI Certification</li>
+                    </ul>
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+
+</body>
+</html>
